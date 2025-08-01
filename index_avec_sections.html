@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOHN BEKAS PRODUCTION</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #000000, #0a3d62);
+            color: white;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header img {
+            width: 120px;
+        }
+        .cover {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            display: block;
+        }
+        .services, .contact {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .gallery {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .gallery img {
+            width: 30%;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+        form button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #0984e3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 15px;
+            border-radius: 50%;
+            font-size: 24px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="LogoJB.png" alt="Logo JB" />
+        <h1>JOHN BEKAS PRODUCTION</h1>
+        <p>Impression sur tout support | Design Graphique | Photographie</p>
+    </header>
+
+    <img src="couverture.jpg" alt="Couverture" class="cover" />
+
+    <section class="services">
+        <h2>Nos Réalisations</h2>
+        <div class="gallery">
+            <img src="pub1.jpg" alt="Publicité 1">
+            <img src="pub2.jpg" alt="Publicité 2">
+            <img src="pub3.jpg" alt="Publicité 3">
+        </div>
+    </section>
+
+    
+<section class="services">
+    <h2>Portfolio / Nos Travaux</h2>
+    <div class="gallery">
+        <img src="portfolio1.jpg" alt="Travail 1">
+        <img src="portfolio2.jpg" alt="Travail 2">
+        <img src="portfolio3.jpg" alt="Travail 3">
+        <img src="portfolio4.jpg" alt="Travail 4">
+    </div>
+</section>
+
+<section class="services">
+    <h2>Blog / Actualités</h2>
+    <article style="margin-bottom: 20px;">
+        <h3>📢 1 août 2025 - Promo Flyers A5</h3>
+        <p>Flyers A5, A4, A3, A2 couleur pour toute commande. Offre valable jusqu'au 10 août !</p>
+    </article>
+    <article>
+        <h3>🖨️ Nouvel équipement d'impression</h3>
+        <p>Nous avons acquis une imprimante laser rapide pour une qualité encore meilleure. Venez découvrir nos nouveautés !</p>
+    </article>
+</section>
+<section class="contact">
+        <h2>Contactez-nous</h2>
+        <p>Email : willonjb@gmail.com | Téléphone : +243977507509</p>
+        <p>Adresse : Goma, RDC - Commune de Karisimbi, Quartier Ndosho</p>
+        <form>
+            <input type="text" placeholder="Votre nom" required />
+            <input type="email" placeholder="Votre email" required />
+            <textarea rows="5" placeholder="Votre message" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <a class="whatsapp" href="https://wa.me/243977507509" target="_blank">💬</a>
+</body>
+</html>
